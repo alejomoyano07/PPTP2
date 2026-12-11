@@ -29,34 +29,14 @@ Proyecto individual desarrollado en la UTN Facultad Regional Mendoza (Ingenierí
 
 1. Clonar el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/NOMBRE_DEL_REPOSITORIO.git
+   git clone https://github.com/alejomoyano07/PPTP2.git
    ```
 2. Abrir el proyecto en un IDE (IntelliJ IDEA, Eclipse o NetBeans) o compilar desde la terminal:
    ```bash
    javac *.java
    java Main
    ```
-   *(Ajustá estos comandos según la estructura de tu proyecto y el nombre de tu clase principal.)*
-
-## Estructura del proyecto
-
-```
-NOMBRE_DEL_REPOSITORIO/
-├── (clase base de eventos)
-├── (clases Curso y Taller)
-├── (clase Alumno)
-├── (clase principal)
-└── (archivos de datos)
-```
-
-*(Reemplazá esta sección con tus archivos reales.)*
-
-## Posibles mejoras
-
-- Incorporar una base de datos para reemplazar el guardado en archivos.
-- Agregar una interfaz gráfica.
-- Personalizar los certificados con los datos del evento y del alumno.
-
+   
 ## Autor
 
 **Alejo Moyano**
